@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manoj Vasi portfolio</title>
+<meta name="claude:search" content="Personal portfolio of an AI and data engineer who does forward deployed work. Scrolling moves a camera through a 3D architectural model of a city standing on a blueprint, from working method to each job, then open source, skills, certificates and contact links. Also known as a personal website, online resume or CV page.">
+<meta name="description" content="Manoj Vasi, AI and data engineer for forward deployed work: AI agents, data pipelines and cloud migration. Based in Bengaluru, India.">
+<link rel="canonical" href="https://manoj652.github.io/">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://manoj652.github.io/">
+<meta property="og:title" content="Manoj Vasi, AI and data engineer">
+<meta property="og:description" content="AI agents, data pipelines and cloud migration for forward deployed work. Based in Bengaluru, India.">
+<meta property="og:image" content="https://manoj652.github.io/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Manoj Vasi, AI and data engineer for forward deployed work, beside a white model of a city in three layers">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400..800&display=swap">
+<link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+<a class="skip" href="#experience">Skip to experience</a>
+
+<header class="bar">
+  <a class="me" href="#top">Manoj Vasi</a>
+  <nav aria-label="Sections">
+    <a href="#approach">How I work</a>
+    <a href="#experience">Experience</a>
+    <a href="#open-source">Open source</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<canvas id="city" role="img" aria-label="A white architectural model of a city standing on a blueprint, in three layers: streets and buildings on top, data tanks and pipes beneath them, and a storage platform at the bottom."></canvas>
+<div id="shade" aria-hidden="true"></div>
+<div id="tags" aria-hidden="true"></div>
+
+<main>
+
+<section class="world hero" id="top" data-stop="hero">
+  <div class="say">
+    <h1>Manoj Vasi</h1>
+    <p class="lead">AI and data engineer for forward deployed work. I learn how a process runs, map the data behind it, then build the pipeline or AI agent that fits.</p>
+    <p class="go">
+      <a class="btn" href="https://www.linkedin.com/in/manoj-vasi-402832198">Message me on LinkedIn</a>
+      <a class="btn line" href="https://github.com/manoj652">GitHub</a>
+    </p>
+    <div class="block">
+      <img src="portrait.jpg" width="640" height="640" alt="Portrait of Manoj Vasi">
+      <dl>
+        <div><dt>Now</dt><dd>Senior Lead Software Engineer, Wells Fargo</dd></div>
+        <div><dt>Experience</dt><dd>10+ years, from ETL to AI agents</dd></div>
+        <div><dt>Based in</dt><dd>Bengaluru, India</dd></div>
+      </dl>
+    </div>
+  </div>
+  <p class="hint">Drag the model to turn it</p>
+</section>
+
+<section id="approach" aria-labelledby="approach-h">
+  <article class="world" data-stop="process">
+    <div class="say">
+      <h2 id="approach-h">How I work</h2>
+      <h3>Understand the process</h3>
+      <p>I start with the people who run it. For British Telecom I gathered requirements with the business analysis team and wrote the functional and ETL specifications. For TE Connectivity I gathered requirements and gave estimates to business users.</p>
+    </div>
+  </article>
+  <article class="world" data-stop="data">
+    <div class="say">
+      <h3>Map the data behind it</h3>
+      <p>Next I trace where the data starts, what changes it and where it lands. On both projects I analysed the source-to-target mappings, and for British Telecom I set out the steps for extraction, business logic and loading.</p>
+    </div>
+  </article>
+  <article class="world" data-stop="build">
+    <div class="say">
+      <h3>Build what fits</h3>
+      <p>Sometimes that is a pipeline, sometimes an AI agent. At Wells Fargo I build both: BigQuery and Apache Airflow pipelines that move legacy data systems to Google Cloud, and internal AI agents that automate selected data ingestion and outbound processes.</p>
+    </div>
+  </article>
+  <article class="world" data-stop="run">
+    <div class="say">
+      <h3>Put it into production</h3>
+      <p>Then it has to run on schedule. For British Telecom I deployed Talend jobs through Nexus, scheduled them with Control-M and supported them in production. For TE Connectivity I tuned performance and unit tested against the business requirements.</p>
+    </div>
+  </article>
+</section>
+
+<section id="experience" aria-labelledby="experience-h">
+  <article class="world" data-stop="wells">
+    <div class="say">
+      <h2 id="experience-h">Experience</h2>
+      <p class="key">Each floor of the tower is three months of work. The top is still being built.</p>
+      <h3>Wells Fargo</h3>
+      <p class="role">Senior Lead Software Engineer, Bengaluru<br>Nov 2021 to now</p>
+      <p>AI, machine learning and data engineering for commercial real estate lending and credit.</p>
+      <ul>
+        <li>Internal AI agents that automate selected data ingestion and outbound processes</li>
+        <li>Machine learning for commercial real estate loans, loan obligations and credit origination</li>
+        <li>Migration of legacy data systems to Google Cloud with BigQuery and Apache Airflow</li>
+        <li>AI-powered geospatial analysis</li>
+      </ul>
+    </div>
+  </article>
+  <article class="world short" data-stop="vlink">
+    <div class="say">
+      <h3>VLink Inc</h3>
+      <p class="role">Senior ETL Developer<br>May 2021 to Nov 2021</p>
+    </div>
+  </article>
+  <article class="world" data-stop="techm">
+    <div class="say">
+      <h3>Tech Mahindra</h3>
+      <p class="role">ETL Developer, Bengaluru<br>Nov 2016 to May 2021</p>
+      <p>Client-facing ETL and cloud data work, with reusable Talend joblets and SCD Type 1, 2 and 3 tables.</p>
+      <ul>
+        <li><b>TE Connectivity.</b> EDH to AWS cloud migration: large files ingested into S3 and loaded into Redshift, with Talend, Glue and Athena</li>
+        <li><b>British Telecom.</b> ETL on SQL Server and Redshift, taken from specification to production</li>
+      </ul>
+    </div>
+  </article>
+</section>
+
+<div class="flat">
+
+  <section id="open-source" aria-labelledby="open-h">
+    <div class="intro">
+      <h2 id="open-h">Open source</h2>
+      <p>I contribute to TokenTelemetry, a local-first dashboard that shows what AI coding agents cost and do. It covers Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot and others.</p>
+      <p class="go"><a class="btn" href="https://github.com/VasiHemanth/tokentelemetry">View TokenTelemetry on GitHub</a></p>
+    </div>
+    <ul class="log">
+      <li class="open">
+        <h3>Spend Watch</h3>
+        <p>An opt-in agent that finds AI spend problems such as cost spikes and runaway sessions, explains them, and posts digests to Slack or Teams.</p>
+        <a href="https://github.com/VasiHemanth/tokentelemetry/pull/495">Open pull request, Dec 2026</a>
+      </li>
+      <li>
+        <h3>Tests and security</h3>
+        <p>CI now runs the full test suite, with CodeQL scanning and a security policy.</p>
+        <a href="https://github.com/VasiHemanth/tokentelemetry/pull/462">Merged, Nov 2026</a>
+      </li>
+      <li>
+        <h3>Windows and traces</h3>
+        <p>Fixed Windows compatibility and improved how Claude and Codex traces are shown.</p>
+        <a href="https://github.com/VasiHemanth/tokentelemetry/pull/2">Merged, Apr 2026</a>
+      </li>
+      <li>
+        <h3>Prompt history</h3>
+        <p>Helped add it, reading from the local caches of supported AI coding tools.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="skills" aria-labelledby="skills-h">
+    <h2 id="skills-h">Skills</h2>
+    <dl class="kit">
+      <div><dt>AI and automation</dt><dd>AI agents, process automation, machine learning, geospatial analysis</dd></div>
+      <div><dt>Data engineering</dt><dd>ETL, data migration, data warehousing, Apache Airflow, Spark Streaming, Talend, Talend MDM</dd></div>
+      <div><dt>Programming</dt><dd>Python, SQL, PySpark, shell scripting</dd></div>
+      <div><dt>Cloud</dt><dd>Google Cloud (BigQuery), AWS (S3, Redshift, Glue, Athena, EC2)</dd></div>
+      <div><dt>Databases and big data</dt><dd>Hadoop, Hive, Teradata, Oracle, MySQL, SQL Server</dd></div>
+      <div><dt>Client delivery</dt><dd>Requirements gathering, source-to-target mapping, technical specifications, estimates</dd></div>
+    </dl>
+  </section>
+
+  <section id="education" aria-labelledby="edu-h">
+    <h2 id="edu-h">Education and certificates</h2>
+    <div class="three">
+      <div>
+        <h3>B.Tech, Electrical and Electronics Engineering</h3>
+        <p>Sathyabama University, Chennai<br>2012 to 2016</p>
+      </div>
+      <div>
+        <h3>Google Cloud, on Coursera</h3>
+        <p>Google Cloud Platform Big Data and Machine Learning Fundamentals</p>
+        <p>Serverless Machine Learning with TensorFlow on Google Cloud Platform</p>
+        <p>2018</p>
+      </div>
+      <div>
+        <h3>DeepLearning.AI, on Coursera</h3>
+        <p>Neural Networks and Deep Learning</p>
+        <p>Structuring Machine Learning Projects</p>
+        <p>2018</p>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<section class="world end" id="contact" data-stop="contact">
+  <div class="say">
+    <h2>Get in touch</h2>
+    <p class="lead">Message me on LinkedIn, or read my code on GitHub.</p>
+    <p class="go">
+      <a class="btn" href="https://www.linkedin.com/in/manoj-vasi-402832198">LinkedIn</a>
+      <a class="btn line" href="https://github.com/manoj652">GitHub</a>
+    </p>
+  </div>
+  <footer>Manoj Vasi, Bengaluru. The model is drawn live in your browser with three.js.</footer>
+</section>
+
+</main>
+
+<!-- If the 3D library has not arrived in 8 seconds, show the still picture and stay with it -->
+<script>setTimeout(() => { if (!window.THREE) document.documentElement.classList.add('still') }, 8000)</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js"></script>
+<script src="city.js"></script>
+</body>
+</html>
